@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VN HARMONIC</title>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+    body { background-color:#111; color:#fff; scroll-behavior:smooth; }
+
+    header { background-color:#000; color:#fff; padding:20px 0; text-align:center; position:sticky; top:0; z-index:1000; }
+    header h1 { font-size:2.8rem; letter-spacing:3px; color:#FFD700; }
+    nav { margin-top:10px; }
+    nav a { color:#fff; margin:0 15px; text-decoration:none; font-weight:bold; }
+    nav a:hover { color:#FFD700; }
+
+    .hero { background: url('https://images.unsplash.com/photo-1593642634315-48f5414c3ad9?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat; height:400px; display:flex; align-items:center; justify-content:center; color:#FFD700; text-shadow:2px 2px 8px #000; }
+    .hero h2 { font-size:3rem; text-align:center; }
+
+    section { padding:60px 20px; max-width:1000px; margin:auto; opacity:0; transform:translateY(50px); transition:all 0.8s ease; }
+    section.visible { opacity:1; transform:translateY(0); }
+    section h3 { text-align:center; font-size:2rem; margin-bottom:40px; color:#FFD700; }
+
+    .cards, .gallery, .products { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+    .card, .product { background:#222; padding:20px; border-radius:10px; flex:1 1 250px; box-shadow:0 4px 10px rgba(0,0,0,0.5); text-align:center; transition: transform 0.3s, box-shadow 0.3s; }
+    .card:hover, .product:hover { transform:translateY(-10px); box-shadow:0 8px 20px rgba(255,215,0,0.5); }
+    .card h4, .product h4 { margin-bottom:15px; color:#FFD700; }
+    .card p, .product p { color:#ccc; }
+
+    .gallery img { width:250px; height:150px; object-fit:cover; border-radius:10px; transition: transform 0.3s; }
+    .gallery img:hover { transform:scale(1.1); }
+
+    footer { background-color:#000; color:#fff; text-align:center; padding:20px; margin-top:40px; }
+
+    .instagram { position:fixed; bottom:20px; right:20px; background-color:#C13584; color:#fff; padding:15px 20px; border-radius:50px; font-weight:bold; text-decoration:none; box-shadow:0 4px 8px rgba(0,0,0,0.3); transition: transform 0.3s; z-index:1000; }
+    .instagram:hover { transform:scale(1.1); }
+
+    a { color:#FFD700; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+
+    @media (max-width:768px) { .cards, .gallery, .products { flex-direction:column; align-items:center; } }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>VN HARMONIC</h1>
+    <nav>
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>Qualidade em instrumentos e acessórios</h2>
+</div>
+
+<section id="servicos">
+    <h3>Nossos Serviços</h3>
+    <div class="cards">
+        <div class="card">
+            <h4>Limpeza e Manutenção</h4>
+            <p>Limpeza completa e manutenção de todos os instrumentos musicais, com cuidado profissional.</p>
+        </div>
+        <div class="card">
+            <h4>Venda de Acessórios</h4>
+            <p>Palhetas, bocais, cordas, estojos e muito mais para todos os instrumentos.</p>
+        </div>
+        <div class="card">
+            <h4>Instrumentos à Venda</h4>
+            <p>Instrumentos novos e usados, de qualidade garantida, para músicos de todos os níveis.</p>
+        </div>
+    </div>
+</section>
+
+<section id="galeria">
+    <h3>Galeria de Instrumentos</h3>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1606813903031-ef7b6a5d44b7?auto=format&fit=crop&w=500&q=80" alt="Instrumento 1">
+        <img src="https://images.unsplash.com/photo-1606741961742-6c7f0f12c7a4?auto=format&fit=crop&w=500&q=80" alt="Instrumento 2">
+        <img src="https://images.unsplash.com/photo-1589927986089-35812386f1a0?auto=format&fit=crop&w=500&q=80" alt="Instrumento 3">
+    </div>
+</section>
+
+<section id="produtos">
+    <h3>Acessórios para Todos os Instrumentos</h3>
+    <div class="products">
+        <!-- Violino -->
+        <div class="product">
+            <h4>Arco de Violino</h4>
+            <p>Arco de alta qualidade para melhor desempenho do seu violino.</p>
+        </div>
+        <div class="product">
+            <h4>Estojos de Violino</h4>
+            <p>Estojo resistente e elegante, protege seu instrumento.</p>
+        </div>
+        <div class="product">
+            <h4>Cordas de Violino</h4>
+            <p>Cordas novas para qualquer nível de músico.</p>
+        </div>
+        <!-- Sax -->
+        <div class="product">
+            <h4>Palhetas de Saxofone</h4>
+            <p>Palhetas Vandoren para sax alto, tenor, soprano e barítono.</p>
+        </div>
+        <div class="product">
+            <h4>Bocal de Sax</h4>
+            <p>Bocais confortáveis com ótima sonoridade.</p>
+        </div>
+        <!-- Trombone -->
+        <div class="product">
+            <h4>Boquilhas de Trombone</h4>
+            <p>Diversos tamanhos para melhor desempenho e conforto.</p>
+        </div>
+        <div class="product">
+            <h4>Cursos e Slides</h4>
+            <p>Slides de reposição e manutenção do trombone.</p>
+        </div>
+        <!-- Trompete -->
+        <div class="product">
+            <h4>Boquilhas de Trompete</h4>
+            <p>Boquilhas para iniciantes e profissionais.</p>
+        </div>
+        <div class="product">
+            <h4>Estojo de Trompete</h4>
+            <p>Estojo resistente para transporte seguro.</p>
+        </div>
+        <!-- Outros acessórios -->
+        <div class="product">
+            <h4>Cordas de Guitarra e Violão</h4>
+            <p>Cordas de alta qualidade para violão e guitarra.</p>
+        </div>
+        <div class="product">
+            <h4>Palhetas de Diversos Instrumentos</h4>
+            <p>Palhetas para flauta, clarinete, sax, trompete, trombone.</p>
+        </div>
+        <div class="product">
+            <h4>Metais e Partes Substitutas</h4>
+            <p>Peças de reposição para trompete, trombone e outros metais.</p>
+        </div>
+    </div>
+</section>
+
+<section id="sobre">
+    <h3>Sobre a VN HARMONIC</h3>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+        A VN HARMONIC nasceu da paixão pela música e pelos instrumentos de sopro, corda e percussão. 
+        Nosso objetivo é oferecer serviço de alta qualidade, acessórios confiáveis e instrumentos que inspiram músicos de todos os estilos.
+    </p>
+</section>
+
+<section id="contato">
+    <h3>Contato</h3>
+    <p style="text-align:center;">Nos siga no Instagram!</p>
+    <p style="text-align:center; margin-top:10px;"><strong>Instagram:</strong> <a href="https://www.instagram.com/vn_harmonic_/" target="_blank">@vn_harmonic_</a></p>
+</section>
+
+<a href="https://www.instagram.com/vn_harmonic_/" class="instagram" target="_blank">Instagram</a>
+
+<footer>
+    <p>© 2025 VN HARMONIC. Todos os direitos reservados.</p>
+</footer>
+
+<script>
+    // Animação fade-in ao rolar
+    const sections = document.querySelectorAll('section');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting){
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.1 });
+    sections.forEach(section => { observer.observe(section); });
+</script>
+
+</body>
+</html>
